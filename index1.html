@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshTreats | Healthy Taste. Modern Style.</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">FreshTreats</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Healthy Taste. Modern Style.</h1>
+      <p>From smoothies to ice creams — experience health and flavor together!</p>
+      <button class="btn" onclick="scrollToMenu()">Explore Menu</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-content">
+      <h2>About FreshTreats</h2>
+      <p>
+        At FreshTreats, we blend health with happiness. Our mission is to make every sip and bite both delicious 
+        and guilt-free. Whether it’s a fruit-based ice cream, a protein smoothie, or an organic coffee, 
+        everything is made with love and care.
+      </p>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <h2>Our Popular Picks</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/icecream.jpg" alt="Healthy Ice Cream">
+        <h3>Fruit Fusion Ice Cream</h3>
+        <p>Made from real fruits with zero added sugar.</p>
+      </div>
+      <div class="card">
+        <img src="images/coffee.jpg" alt="Coffee">
+        <h3>Organic Cold Brew</h3>
+        <p>Refreshing and rich, slow-brewed for 12 hours.</p>
+      </div>
+      <div class="card">
+        <img src="images/smoothie.jpg" alt="Smoothie">
+        <h3>Berry Boost Smoothie</h3>
+        <p>Power-packed with vitamins and antioxidants.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Have a question or feedback? We’d love to hear from you!</p>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="4" placeholder="Your Message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FreshTreats | Eat Healthy, Stay Happy</p>
+  </footer>
+
+  <script>
+    // Smooth scroll to menu
+    function scrollToMenu() {
+      document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Contact form alert
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Thanks for reaching out! We'll get back to you soon 🍓");
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

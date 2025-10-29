@@ -1,0 +1,12 @@
+body{
+    margin:0;
+    padding:0;
+
+}
+
+.contact-form{
+    background-color: bisque;
+    width:fit-content;
+    height: 500px;
+    border-radius: 5px;
+}
